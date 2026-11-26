@@ -11,7 +11,7 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Sanzio-br&show_icons=true&theme=radical&hide_border=true" alt="Brian's GitHub Stats">
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=Sanzio-br&show_icons=true&theme=radical&hide_border=true" alt="Brian's GitHub Stats"> -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sanzio-br&theme=radical&hide_border=true" alt="Brian's GitHub Streak">
 </p>
 
